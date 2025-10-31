@@ -6,9 +6,9 @@ Welcome to the homebridge-denon-tv wiki!
 
 ## Troubleshooting
 * If for some reason the device is not displayed in HomeKit app try this procedure:
-  * Using Config UI:
+  * Using Homebridge UI:
     * Go to Homebridge Settings >> Reset Options >> Disconnect Bridge/Camera/TV/External Accessories.
-    * Remove the AVR child bridge and the accessory, restart homebridge and try to add it again.
+    * Remove the AVR child bridge and the accessory, restart homebridge and try to add only accessory again.
   * Alternative method:
     * Go to `./homebridge/persist` macOS or `/var/lib/homebridge/persist` for RPI.
     * Remove `AccessoryInfo.xxx` file which contain Your device data: `{"displayName":"AV Receiver"}`.
